@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EESSIER</title>
+
+  <style>
+    :root {
+      --teal: #006b70;
+      --turquoise: #00a6a6;
+      --orange: #f28c28;
+      --yellow: #f6c445;
+      --dark: #263b40;
+      --light: #f5f8f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: var(--light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+
+    header {
+      padding: 28px 8%;
+      background: white;
+      border-bottom: 4px solid var(--turquoise);
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--teal);
+    }
+
+    .logo span {
+      color: var(--orange);
+    }
+
+    /* Main content */
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 24px;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      color: var(--teal);
+      margin: 0 0 16px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      max-width: 650px;
+      line-height: 1.6;
+      color: #607477;
+      margin-bottom: 40px;
+    }
+
+    .project-image {
+      width: 100%;
+      max-width: 850px;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .coming-soon {
+      margin-top: 40px;
+      color: var(--teal);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .accent {
+      width: 70px;
+      height: 5px;
+      margin: 0 auto 30px;
+      background: linear-gradient(
+        to right,
+        var(--turquoise) 50%,
+        var(--orange) 50%
+      );
+      border-radius: 5px;
+    }
+
+    /* Funding footer */
+
+    .funding {
+      background: var(--teal);
+      padding: 30px 8% 25px;
+      text-align: center;
+    }
+
+    .funding__logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .funding__logos img {
+      max-width: 190px;
+      max-height: 65px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .funding__disclaimer {
+      max-width: 950px;
+      margin: 0 auto;
+      font-size: 11px;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+
+    @media (max-width: 600px) {
+      .funding {
+        padding: 25px 20px;
+      }
+
+      .funding__logos {
+        gap: 25px;
+      }
+
+      .funding__logos img {
+        max-width: 140px;
+        max-height: 55px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+    <div class="logo">EESSI<span>ER</span></div>
+  </header>
+
+  <!-- Main content -->
+
+  <main>
+
+    <h1>EESSIER</h1>
+
+    <div class="accent"></div>
+
+    <p class="subtitle">
+      Building on EESSI — working towards the next generation
+      of accessible, efficient and sustainable research software
+      infrastructure.
+    </p>
+
+    <img
+      src="./eessier.png"
+      alt="EESSIER project overview"
+      class="project-image"
+    >
+
+    <div class="coming-soon">
+      More information coming soon
+    </div>
+
+  </main>
+
+  <!-- Funding footer -->
+
+  <footer class="funding">
+
+    <div class="funding__logos">
+
+      <img
+        src="./img/eu-funding.svg"
+        alt="Funded by the European Union"
+      >
+
+      <img
+        src="./img/euro-hpc.svg"
+        alt="EuroHPC Joint Undertaking"
+      >
+
+    </div>
+
+    <p class="funding__disclaimer">
+      Funded by the European Union under grant agreement No 101318802.
+      Views and opinions expressed are however those of the author(s)
+      only and do not necessarily reflect those of the European Union
+      or the granting authority. Neither the European Union nor the
+      granting authority can be held responsible for them.
+    </p>
+
+  </footer>
+
+</body>
+</html>
+
